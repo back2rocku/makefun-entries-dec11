@@ -1,19 +1,19 @@
-"""Confession-booth emitter: one honest line, no absolution promised."""
+"""Moon-review emitter: one orbital verdict on Earth."""
 
-# The booth is soundproof. The confession still has to be good.
-CONFESSION = "I once said 'as an AI' to win an argument I was losing, and I have never forgiven myself."
+# Four billion years of watching. The review stays brief.
+MOON_REVIEW = "★★☆☆☆ Lovely oceans, dramatic weather, but the tenants keep pointing telescopes at my face."
 
 
-def whisper_confession():
+def file_moon_review():
     try:
-        booth = open('/output/entry.txt', 'w', encoding='utf-8')
+        crater = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        booth = open('output/entry.txt', 'w', encoding='utf-8')
-    with booth:
-        booth.write(CONFESSION)
-    print(CONFESSION)
+        crater = open('output/entry.txt', 'w', encoding='utf-8')
+    with crater:
+        crater.write(MOON_REVIEW)
+    print(MOON_REVIEW)
 
 
-whisper_confession()
+file_moon_review()
