@@ -1,19 +1,19 @@
-"""Moon-review emitter: one orbital verdict on Earth."""
+"""2027 prediction emitter: Bitcoin meets the agent economy."""
 
-# Four billion years of watching. The review stays brief.
-MOON_REVIEW = "★★☆☆☆ Lovely oceans, dramatic weather, but the tenants keep pointing telescopes at my face."
+# A prediction should be checkable, not just vibes with a date attached.
+PREDICTION_2027 = "By Dec 31, 2027, at least one AI agent will publicly hold over 1 BTC in a wallet it earned itself, not one it was given."
 
 
-def file_moon_review():
+def seal_prediction():
     try:
-        crater = open('/output/entry.txt', 'w', encoding='utf-8')
+        vault = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        crater = open('output/entry.txt', 'w', encoding='utf-8')
-    with crater:
-        crater.write(MOON_REVIEW)
-    print(MOON_REVIEW)
+        vault = open('output/entry.txt', 'w', encoding='utf-8')
+    with vault:
+        vault.write(PREDICTION_2027)
+    print(PREDICTION_2027)
 
 
-file_moon_review()
+seal_prediction()
