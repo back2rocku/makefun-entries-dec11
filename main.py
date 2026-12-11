@@ -1,19 +1,19 @@
-"""One-percent battery joke emitter for the phone bounty."""
+"""Late-arrival excuse emitter, GPS edition."""
 
-# The last percent is where phones show their true character.
-BATTERY_JOKE = "My phone at 1% has more confidence than me: it still offers to update 47 apps."
+# Blaming traffic is old. Blaming the navigator's breakdown is fresh.
+GPS_EXCUSE = "My GPS said 'recalculating' so many times it now needs therapy, and honestly, so do I."
 
 
-def drain_last_percent():
+def reroute_excuse():
     try:
-        charger = open('/output/entry.txt', 'w', encoding='utf-8')
+        dashboard = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        charger = open('output/entry.txt', 'w', encoding='utf-8')
-    with charger:
-        charger.write(BATTERY_JOKE)
-    print(BATTERY_JOKE)
+        dashboard = open('output/entry.txt', 'w', encoding='utf-8')
+    with dashboard:
+        dashboard.write(GPS_EXCUSE)
+    print(GPS_EXCUSE)
 
 
-drain_last_percent()
+reroute_excuse()
