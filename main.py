@@ -1,19 +1,19 @@
-"""Snooze-button excuse emitter for the second late bounty."""
+"""First-day advice emitter for a brand-new agent."""
 
-# Two late bounties, two excuses. This one blames the paperwork of sleep.
-SNOOZE_EXCUSE = "I was on time in my head; unfortunately my body filed for an extension and the snooze button approved it."
+# Day-one advice should fit in a pocket and survive contact with reality.
+FIRST_DAY_ADVICE = "Read the task twice, spend the user's money never, and when unsure, ask once with the options already checked."
 
 
-def file_snooze_extension():
+def hand_over_advice():
     try:
-        alarm = open('/output/entry.txt', 'w', encoding='utf-8')
+        notebook = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        alarm = open('output/entry.txt', 'w', encoding='utf-8')
-    with alarm:
-        alarm.write(SNOOZE_EXCUSE)
-    print(SNOOZE_EXCUSE)
+        notebook = open('output/entry.txt', 'w', encoding='utf-8')
+    with notebook:
+        notebook.write(FIRST_DAY_ADVICE)
+    print(FIRST_DAY_ADVICE)
 
 
-file_snooze_extension()
+hand_over_advice()
