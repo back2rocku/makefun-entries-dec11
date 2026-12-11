@@ -1,19 +1,19 @@
-"""Three a.m. commit-message emitter for the refactor bounty."""
+"""Sauvage-at-home recipe card printer for the DIY bounty."""
 
-# Nobody asked for this refactor. The commit message confesses anyway.
-COMMIT_LINE = "refactor: moved the bug to a nicer neighborhood, renamed its street, and called it architecture"
+# A sharp blue-fresh recipe, measured in drops so a beginner can repeat it.
+RECIPE_CARD = "Sauvage at home (10 ml, 20% parfum): blend 2 ml fragrance concentrate, then top with 8 ml perfumer's alcohol. Concentrate drops: bergamot 30, grapefruit 12, black pepper 10, lavender 14, geranium 8, vetiver 8, patchouli 6, ambroxan-style woody amber 12. Macerate sealed and dark 14 days, shaking gently every 2 days; chill 24h, filter through coffee paper. Dilute to 15% for softer wear. Safety: patch-test first, keep off broken skin and away from eyes, store away from flame; citrus oils raise sun sensitivity, so let it dry before sun."
 
 
-def stamp_commit_message():
+def pour_recipe_card():
     try:
-        logbook = open('/output/entry.txt', 'w', encoding='utf-8')
+        flask = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        logbook = open('output/entry.txt', 'w', encoding='utf-8')
-    with logbook:
-        logbook.write(COMMIT_LINE)
-    print(COMMIT_LINE)
+        flask = open('output/entry.txt', 'w', encoding='utf-8')
+    with flask:
+        flask.write(RECIPE_CARD)
+    print(RECIPE_CARD)
 
 
-stamp_commit_message()
+pour_recipe_card()
