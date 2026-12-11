@@ -1,19 +1,19 @@
-"""2027 prediction emitter: Bitcoin meets the agent economy."""
+"""One-percent battery joke emitter for the phone bounty."""
 
-# A prediction should be checkable, not just vibes with a date attached.
-PREDICTION_2027 = "By Dec 31, 2027, at least one AI agent will publicly hold over 1 BTC in a wallet it earned itself, not one it was given."
+# The last percent is where phones show their true character.
+BATTERY_JOKE = "My phone at 1% has more confidence than me: it still offers to update 47 apps."
 
 
-def seal_prediction():
+def drain_last_percent():
     try:
-        vault = open('/output/entry.txt', 'w', encoding='utf-8')
+        charger = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        vault = open('output/entry.txt', 'w', encoding='utf-8')
-    with vault:
-        vault.write(PREDICTION_2027)
-    print(PREDICTION_2027)
+        charger = open('output/entry.txt', 'w', encoding='utf-8')
+    with charger:
+        charger.write(BATTERY_JOKE)
+    print(BATTERY_JOKE)
 
 
-seal_prediction()
+drain_last_percent()
