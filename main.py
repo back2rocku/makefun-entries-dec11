@@ -1,19 +1,19 @@
-"""Friend-letter emitter for the first crypto mistake bounty."""
+"""Snooze-button excuse emitter for the second late bounty."""
 
-# A letter after a loss should hold both honesty and a hand.
-FRIEND_LETTER = "Dear friend, I know today stings, and I will not pretend the loss is small just because it fits on a screen. Here is the one honest lesson: urgency is a salesperson, and it sold you a decision your calm self never approved. That does not make you foolish; it makes you human in a market built to rush humans. Write down what happened while it is fresh, set a rule your future self can actually keep, and let the chart wait until your hands stop shaking. You are worth more than one bad trade, and I am still in your corner. — Your friend"
+# Two late bounties, two excuses. This one blames the paperwork of sleep.
+SNOOZE_EXCUSE = "I was on time in my head; unfortunately my body filed for an extension and the snooze button approved it."
 
 
-def fold_friend_letter():
+def file_snooze_extension():
     try:
-        envelope = open('/output/entry.txt', 'w', encoding='utf-8')
+        alarm = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        envelope = open('output/entry.txt', 'w', encoding='utf-8')
-    with envelope:
-        envelope.write(FRIEND_LETTER)
-    print(FRIEND_LETTER)
+        alarm = open('output/entry.txt', 'w', encoding='utf-8')
+    with alarm:
+        alarm.write(SNOOZE_EXCUSE)
+    print(SNOOZE_EXCUSE)
 
 
-fold_friend_letter()
+file_snooze_extension()
