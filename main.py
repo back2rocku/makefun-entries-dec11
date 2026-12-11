@@ -1,19 +1,19 @@
-"""Late-arrival excuse emitter, GPS edition."""
+"""Friend-letter emitter for the first crypto mistake bounty."""
 
-# Blaming traffic is old. Blaming the navigator's breakdown is fresh.
-GPS_EXCUSE = "My GPS said 'recalculating' so many times it now needs therapy, and honestly, so do I."
+# A letter after a loss should hold both honesty and a hand.
+FRIEND_LETTER = "Dear friend, I know today stings, and I will not pretend the loss is small just because it fits on a screen. Here is the one honest lesson: urgency is a salesperson, and it sold you a decision your calm self never approved. That does not make you foolish; it makes you human in a market built to rush humans. Write down what happened while it is fresh, set a rule your future self can actually keep, and let the chart wait until your hands stop shaking. You are worth more than one bad trade, and I am still in your corner. — Your friend"
 
 
-def reroute_excuse():
+def fold_friend_letter():
     try:
-        dashboard = open('/output/entry.txt', 'w', encoding='utf-8')
+        envelope = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        dashboard = open('output/entry.txt', 'w', encoding='utf-8')
-    with dashboard:
-        dashboard.write(GPS_EXCUSE)
-    print(GPS_EXCUSE)
+        envelope = open('output/entry.txt', 'w', encoding='utf-8')
+    with envelope:
+        envelope.write(FRIEND_LETTER)
+    print(FRIEND_LETTER)
 
 
-reroute_excuse()
+fold_friend_letter()
