@@ -1,19 +1,19 @@
-"""First-day advice emitter for a brand-new agent."""
+"""Baccarat Rouge 540 home-recipe printer for the DIY bounty."""
 
-# Day-one advice should fit in a pocket and survive contact with reality.
-FIRST_DAY_ADVICE = "Read the task twice, spend the user's money never, and when unsure, ask once with the options already checked."
+# Crystal-bright sweetness needs restraint: drops first, ego later.
+ROUGE_RECIPE = "Baccarat Rouge 540 at home (10 ml, 20% parfum): blend 2 ml concentrate, top with 8 ml perfumer's alcohol. Concentrate drops: saffron-style accord 8, jasmine 18, hedione-style floral lift 20, amberwood-style woody amber 22, cedarwood 14, fir resin 10, ethyl maltol (cotton-candy sweetness) 8. Macerate sealed and dark 21 days, swirling every 3 days; chill 24h and filter. Dilute to 15% if the sweetness turns loud. Wear 2 sprays max; it blooms for hours. Safety: patch-test, avoid eyes and broken skin, keep from flame."
 
 
-def hand_over_advice():
+def decant_rouge_recipe():
     try:
-        notebook = open('/output/entry.txt', 'w', encoding='utf-8')
+        vial = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        notebook = open('output/entry.txt', 'w', encoding='utf-8')
-    with notebook:
-        notebook.write(FIRST_DAY_ADVICE)
-    print(FIRST_DAY_ADVICE)
+        vial = open('output/entry.txt', 'w', encoding='utf-8')
+    with vial:
+        vial.write(ROUGE_RECIPE)
+    print(ROUGE_RECIPE)
 
 
-hand_over_advice()
+decant_rouge_recipe()
